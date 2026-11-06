@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+    background-color: beige;
+ 
+}
+
+nav {
+    font-size: xx-large;
+
+}
+
+.buttons {
+    border-radius: 5px;
+    height: 70px;
+    width: 70px;
+    background-color: rgba(159, 159, 73, 0.301);
+}
+
+.buttons:hover {
+    transform: translateY(4px);
+    box-shadow: solid rgb(255, 84, 135);
+}
+
+.homeimg {
+    width: 95%;
+    height: 400px;
+}
+
+.button2 {
+    border-radius: 5px;
+    height: 50px;
+    width: 50px;
+    background-color: rgba(159, 159, 73, 0.301);
+}
+
+.button2:hover {
+    transform: translateY(4px);
+
+}
