@@ -28,3 +28,9 @@ nav{ font-size: xx-large
     width: 95%;
 }
 
+section{display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+}
