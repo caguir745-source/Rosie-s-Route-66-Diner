@@ -6,7 +6,7 @@ body {
 
 nav {
     font-size: xx-large;
-
+    
 }
 
 .buttons {
@@ -23,7 +23,9 @@ nav {
 
 .homeimg {
     width: 95%;
-    height: 400px;
+    height: 450px;
+    border-radius: 100px;
+    border-color: black;
 }
 
 .button2 {
@@ -31,9 +33,14 @@ nav {
     height: 50px;
     width: 50px;
     background-color: rgba(159, 159, 73, 0.301);
+    text-decoration: solid;
 }
 
 .button2:hover {
-    transform: translateY(4px);
+    transform: translateY(-4px);
+    box-shadow: inset;
+}
 
+p {
+    border: 50p;
 }
