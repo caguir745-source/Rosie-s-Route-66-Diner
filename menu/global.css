@@ -86,11 +86,13 @@ footer{
     text-align: center;
     box-shadow: 0px 9px 30px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
+    background-color: rgb(231, 188, 132);
     
 }
 .food-card:hover{
     box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.2);
     transform: translateY(-5px);
+    background-color: whitesmoke;
 }
 
 .add{
@@ -115,4 +117,10 @@ footer{
     cursor: pointer;
     box-shadow: 0 3px 0 rgb(180, 22, 127);
     transition: transform 0.8s ease, box-shadow 0.9s ease, background-color 0.2s ease;
+}
+
+.image{
+    width: 200px;
+    height: auto;
+    border-radius: 20px;
 }
