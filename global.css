@@ -1,13 +1,133 @@
-body {
+body{
+    background-color: bisque;
     text-align: center;
-    background-color: beige;
- 
+
+}
+header{
+    background-color: bisque;
+}
+nav{ 
+    font-size: xx-large;
+    background-color: whitesmoke;
+
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    margin: 10px;
 }
 
-nav {
-    font-size: xx-large;
+.fbutton{
+    display: inline-block;
+    background-color: whitesmoke;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.fbutton:hover{
+    box-shadow: 0px 10px 10px rgb(255, 254, 254); 
+    transform: translateY(7px);
+}
+
+.main-img{
+    height: 450px;
+    width: 95%;
+}
+
+
+.checkered-bg {
+  width: 100%;
+  height: 100vh;
+  background-color: #ffffff;
+  background-image: 
+    linear-gradient(45deg, #000000 25%, transparent 25%), 
+    linear-gradient(-45deg, #000000 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, #000000 75%), 
+    linear-gradient(-45deg, transparent 75%, #000000 75%);
+  background-size: 60px 60px;
+  background-position: 0 0, 0 30px, 30px -30px, -30px 0;
+}
+
+
+footer{
+    background-color: bisque;
+    color: black;
+    text-align: center;
+    padding-bottom: 5px;
     
 }
+
+.food-items{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 0 auto; 
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 30px;
+    width: 1000px
+    
+}
+
+.fbutton{
+    background-color: bisque;
+}
+
+.food-card{
+    background-color: whitesmoke;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0px 9px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    background-color: rgb(231, 188, 132);
+    
+}
+.food-card:hover{
+    box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    background-color: whitesmoke;
+}
+
+.add{
+    position: relative;
+    font-weight: bolder;
+    background-color: #f4e4d0;
+    color: black;
+    padding: 2px;
+    text-align: center;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+.add:hover{
+    font-weight: bolder;
+    background-color: bisque;
+    color: black;
+    padding: 2px;
+    margin: 4px 2px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 3px 0 rgb(180, 22, 127);
+    transition: transform 0.8s ease, box-shadow 0.9s ease, background-color 0.2s ease;
+}
+
+.image{
+    width: 200px;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Main page css */
+
+
 
 .buttons {
     border-radius: 5px;
