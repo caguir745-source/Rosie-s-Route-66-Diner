@@ -1,6 +1,7 @@
 body{
     background-color: bisque;
     text-align: center;
+    font-family: monospace;
 
 }
 header{
@@ -56,12 +57,16 @@ footer{
     color: black;
     text-align: center;
     padding-bottom: 5px;
-    
+}
+footer a {
+    text-decoration: none;
+    font-weight: bolder;
+    color: #000000;
 }
 
 .food-items{
     padding-top: 20px;
-     border-radius:20px;
+    border-radius:20px;
     padding-bottom: 20px;
     margin: 0 auto; 
     background-color: bisque;
@@ -80,21 +85,23 @@ footer{
 }
 
 .food-card{
+    grid-template-columns: repeat(3, 1fr);
     background-color: whitesmoke;
     border-radius: 10px;
     padding: 20px;
     width: 200px;
+    height: 358.27px;
     text-align: center;
     box-shadow: 0px 9px 30px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
     background-color: rgb(231, 188, 132);
-    
 }
 .food-card:hover{
     box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.2);
     transform: translateY(-5px);
     background-color: whitesmoke;
 }
+
 
 .add{
     position: relative;
@@ -122,7 +129,7 @@ footer{
 
 .image{
     width: 200px;
-    height: auto;
+    max-height: 180px;
     border-radius: 20px;
 }
 
@@ -186,3 +193,6 @@ p {
     border-radius: 20px;
 }
 
+
+
+/* About css */
