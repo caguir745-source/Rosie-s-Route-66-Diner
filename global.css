@@ -1,31 +1,45 @@
 body{
-    background-color: bisque;
+    background-color: #111;
     text-align: center;
     font-family: monospace;
-
+ 
+        margin: 0;
+        min-height: 100vh;
+        background-image: repeating-conic-gradient(
+       #000000 0% 25%, 
+        white 0% 50%
+      );
+      background-size: 60px 60px;
+    
 }
 header{
-    background-color: bisque;
+    background-color: #111;
+    border-bottom: 3px solid #ff32c8;
 }
+ header h1 {
+  color: #ff32c8;
+  font-size: 35px;
+ }
 nav{ 
     font-size: xx-large;
-    background-color: whitesmoke;
+    background-color: #111;
 
 }
 nav a{
-    text-decoration: none;
     color: black;
     margin: 10px;
+    text-decoration: none;
 }
 
 .fbutton{
     display: inline-block;
-    background-color: whitesmoke;
-    color: black;
+    color: #ff32c8;
     padding: 10px 20px;
     border-radius: 10px;
     cursor: pointer;
     transition: all 0.3s ease;
+    border: 3px solid #38cfff;
+    background-color: bisque;
 }
 .fbutton:hover{
     box-shadow: 0px 10px 10px rgb(255, 254, 254); 
@@ -35,6 +49,8 @@ nav a{
 .main-img{
     height: 450px;
     width: 95%;
+    border-radius: 20px;
+    border: 3px solid #ff32c8;
 }
 
 
@@ -53,36 +69,38 @@ nav a{
 
 
 footer{
-    background-color: bisque;
-    color: black;
     text-align: center;
-    padding-bottom: 5px;
+    padding-bottom: 5px; 
+    background-color: #111;
+    padding: 18px;
+    color: white;
+        
 }
-footer a {
+footer a , h2 {
     text-decoration: none;
     font-weight: bolder;
-    color: #000000;
+    color: #ff32c8;
+
 }
+
 
 .food-items{
     padding-top: 20px;
     border-radius:20px;
     padding-bottom: 20px;
     margin: 0 auto; 
-    background-color: bisque;
+    background-color: #111;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 50px;
     margin-top: 30px;
-    width: 1000px
-   
+    width: 1000px;
+    color: white;
+    border: 3px solid bisque;
 }
 
-.fbutton{
-    background-color: bisque;
-}
 
 .food-card{
     grid-template-columns: repeat(3, 1fr);
@@ -94,12 +112,16 @@ footer a {
     text-align: center;
     box-shadow: 0px 9px 30px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
-    background-color: rgb(231, 188, 132);
+   background-color: #111;
+    border: 1px solid #ff32c8;
+}
+.food-card h3{
+    color:#38cfff;
 }
 .food-card:hover{
-    box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 20px 20px rgba(238, 234, 234, 0.2);
     transform: translateY(-5px);
-    background-color: whitesmoke;
+   
 }
 
 
@@ -123,14 +145,16 @@ footer a {
     margin: 4px 2px;
     border-radius: 12px;
     cursor: pointer;
-    box-shadow: 0 3px 0 rgb(180, 22, 127);
-    transition: transform 0.8s ease, box-shadow 0.9s ease, background-color 0.2s ease;
+    box-shadow: 0 3px 0 #ff32c8;
+    transition: transform 0.8s ease, box-shadow 0.4s ease, background-color 0.2s ease;
+    transform: translateY(7px);
 }
 
 .image{
     width: 200px;
     max-height: 180px;
     border-radius: 20px;
+    border: 3px solid #38cfff;
 }
 
 /* Main page css */
@@ -154,24 +178,10 @@ footer a {
     height: 450px;
     border-radius: 100px;
     border-color: black;
+    border: 3px solid #ff32c8;
 }
 
-.button2 {
-    border-radius: 5px;
-    height: 50px;
-    width: 50px;
-    background-color: rgba(159, 159, 73, 0.301);
-    text-decoration: solid;
-}
 
-.button2:hover {
-    transform: translateY(-4px);
-    box-shadow: inset;
-}
-
-p {
-    border: 50px;
-}
 
 .checkered-bg {
   width: 100%;
@@ -186,13 +196,81 @@ p {
   background-position: 0 0, 0 30px, 30px -30px, -30px 0;
 }
 
-.info{
-    background-color: bisque;
+.welcome{
+    background-color: #111;
+    color:white;
     width: 900px;
     text-align: center;
     border-radius: 20px;
+    padding: 40px 20px;
+    max-width: 850px;
+    margin: auto;
+    border: 3px solid #38cfff;
+    padding: 40px 20px;
+}
+.welcome h2{
+ color:#38cfff;
+}
+.welcome h1{
+    color:#ff32c8;
+}
+.favorites {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
 }
 
 
 
+.item {
+    background-color: #211b26;
+    border: 2px solid #38cfff;
+    border-radius: 12px;
+    width: 250px;
+    padding: 15px;
+
+}
+
+.item img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
 /* About css */
+
+ .about {
+    background-color: bisque;
+    padding: 40px 20px;
+    max-width: 850px;
+    margin: auto;
+    border-radius: 20px;
+    border: 5px solid #38cfff;
+}
+
+.about h2 {
+    color: #ff32c8;
+    font-size: 30px;
+}
+
+.about h3 {
+ color: #38cfff;
+ font-size: 23px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.about img {
+    width: 100%;
+    max-width: 650px;
+    border: 3px solid #ff32c8;
+    border-radius: 12px;
+    margin: 20px 0;
+}
