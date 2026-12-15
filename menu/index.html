@@ -17,7 +17,14 @@
         <a class="fbutton" href="../index.html">Home</a>
         <a  class="fbutton" href="/menu/index.html">Menu</a>
         <a class="fbutton" href="/about/index.html">About</a>
+        <a class="fbutton" href="/cart/index.html">Cart</a>
         </nav>
+<div id="cart">
+    <h2>My Shopping Cart</h2>
+    <div id="cart-items">Your cart is empty!</div>
+    <h3>Total: $<span id="total">0.00</span></h3>
+</div>
+       
     </header>
 
     
@@ -35,7 +42,7 @@
                             <h3> Rosie's Grand Slam Breakfast</h3>
                             <p class="dis"> A stack of fluffy pancakes topped with butter and syrup, served with scrambled eggs and crispy bacon. </p>
                             <p> 11.99</p>
-                            <button class="add"> Add to Cart</button>
+                           <button class="add" onclick="addToCart('Gran Slam Breakfest', 11.99)">Add to Cart</button>
                         </div>
                     </article>
 
@@ -45,7 +52,7 @@
                             <h3> Route 66 Country Breakfast</h3>
                             <p class="dis">eggs, crispy hash browns, bacon, and toast</p>
                             <p> 10.99</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('Country Breakfest', 10.99)">Add to Cart</button>
                         </div>
                     </article>
 
@@ -55,7 +62,7 @@
                             <h3> Strawberry Highway Waffle</h3>
                             <p class="dis"> A golden Belgian waffle with strawberries, whipped cream, served with sausage. </p>
                             <p> 10.49</p>
-                            <button class="add"> Add to Cart</button>
+                             <button class="add" onclick="addToCart('Waffles', 10.49)">Add to Cart</button>
                         </div>
                     </article>
 
@@ -66,7 +73,7 @@
                             <h3> Route 66 Classic Steak </h3>
                             <p class="dis" > A juicy, perfectly grilled steak cooked to perfection</p>
                             <p> $23.99</p>
-                            <button class="add"> Add to Cart</button>
+                             <button class="add" onclick="addToCart('Steak', 23.99)">Add to Cart</button>
                         </div>
                     </article>
 
@@ -76,7 +83,7 @@
                             <h3> Rosie's Pet Lobster </h3>
                             <p class="dis"> Tender, buttery lobster served fresh with a rich flavor</p>
                             <p> $28.99</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('Lobster', 28.99)">Add to Cart</button>
                         </div>
                     </article>    
 
@@ -86,7 +93,7 @@
                             <h3>Smoky Roadhouse Ribs </h3>
                             <p class="dis"> BBQ ribs coated in smoky, sweet barbecue sauce until tender and delicious.</p>
                             <p> $16.99</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('Ribs', 16.99)">Add to Cart</button>
                         </div>
                     </article>  
 
@@ -99,7 +106,7 @@
                             <h3> Classic Cherry Cheesecake </h3>
                             <p class="dis"> Cheesecake with a buttery graham cracker crust and sweet cherry topping.</p>
                             <p> $5.99</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('Cheesecake', 5.99)">Add to Cart</button>
                         </div>
                     </article>  
 
@@ -109,7 +116,7 @@
                             <h3> Churro Cheesecake </h3>
                             <p class="dis"> A creamy cheesecake layered with cinnamon sugar and a golden churro-inspired crust.</p>
                             <p> $7.49</p>
-                            <button class="add"> Add to Cart</button>
+                             <button class="add" onclick="addToCart('Churro Cheesecake', 7.49)">Add to Cart</button>
                         </div>
                     </article>     
 
@@ -119,7 +126,7 @@
                             <h3> Tres Leches Cake </h3>
                             <p class="dis"> Soft, fluffy sponge cake soaked in three milks and topped with whipped cream and cinnamon.</p>
                             <p> $6.99</p>
-                            <button class="add"> Add to Cart</button>
+                           <button class="add" onclick="addToCart('Tres Leches Cake', 6.99)">Add to Cart</button>
                         </div>
                     </article>    
 
@@ -130,7 +137,7 @@
                             <h3>  Lemonade </h3>
                             <p class="dis"> Refreshing homemade lemonade served ice cold</p>
                             <p> $3.49</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('lemonade', 3.49)">Add to Cart</button>
                         </div>
                     </article>   
 
@@ -140,7 +147,7 @@
                             <h3> BlueBerry Faygo 🫐</h3>
                             <p class="dis"> An icy electric-blue blueberry drink drink it you'll become next  Lil Mosey</p>
                             <p> $5.49</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('BlueBerry Faygo', 5.49)">Add to Cart</button>
                         </div>
                     </article>     
 
@@ -150,7 +157,7 @@
                             <h3> Horchata </h3>
                             <p class="dis"> A creamy, refreshing rice drink blended with cinnamon, vanilla, and milk.</p>
                             <p> $4.49</p>
-                            <button class="add"> Add to Cart</button>
+                            <button class="add" onclick="addToCart('Horchata', 4.49)">Add to Cart</button>
                         </div>
                     </article>      
 
@@ -160,7 +167,7 @@
     <h2>Rosies Route 66 Diner ®</h2>
     <p> Call: 01232-456-7890</p>
     <p> Address: Route 66 Main Street, Beverly Hills,CA 90210</p>
-    <p> <a href="/index.html">Home</a> | <a href="/menu/index.html">Menu</a>| <a href="/about/index.html"> About</a></p>
+    <p> <a href="/index.html">Home</a> | <a href="/menu/index.html"> Menu </a>| <a href="/about/index.html"> About</a></p>
 </footer>
 
 

@@ -10,8 +10,20 @@ body{
         white 0% 50%
       );
       background-size: 60px 60px;
-    
 }
+.checkered-bg {
+  width: 100%;
+  height: 100vh;
+  background-color: #ffffff;
+  background-image: 
+    linear-gradient(45deg, #000000 25%, transparent 25%), 
+    linear-gradient(-45deg, #000000 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, #000000 75%), 
+    linear-gradient(-45deg, transparent 75%, #000000 75%);
+  background-size: 60px 60px;
+  background-position: 0 0, 0 30px, 30px -30px, -30px 0;
+}
+
 header{
     background-color: #111;
     border-bottom: 3px solid #ff32c8;
@@ -23,7 +35,6 @@ header{
 nav{ 
     font-size: xx-large;
     background-color: #111;
-
 }
 nav a{
     color: black;
@@ -52,21 +63,6 @@ nav a{
     border-radius: 20px;
     border: 3px solid #ff32c8;
 }
-
-
-.checkered-bg {
-  width: 100%;
-  height: 100vh;
-  background-color: #ffffff;
-  background-image: 
-    linear-gradient(45deg, #000000 25%, transparent 25%), 
-    linear-gradient(-45deg, #000000 25%, transparent 25%), 
-    linear-gradient(45deg, transparent 75%, #000000 75%), 
-    linear-gradient(-45deg, transparent 75%, #000000 75%);
-  background-size: 60px 60px;
-  background-position: 0 0, 0 30px, 30px -30px, -30px 0;
-}
-
 
 footer{
     text-align: center;
@@ -157,6 +153,22 @@ footer a , h2 {
     border: 3px solid #38cfff;
 }
 
+#cart {
+    background: black;
+    color: hotpink;
+    border: 2px solid deepskyblue;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+#cart button {
+    background: hotpink;
+    color: white;
+    border: 1px solid deepskyblue;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
 /* Main page css */
 
 
@@ -179,21 +191,6 @@ footer a , h2 {
     border-radius: 100px;
     border-color: black;
     border: 3px solid #ff32c8;
-}
-
-
-
-.checkered-bg {
-  width: 100%;
-  height: 100vh;
-  background-color: #ffffff;
-  background-image: 
-    linear-gradient(45deg, #000000 25%, transparent 25%), 
-    linear-gradient(-45deg, #000000 25%, transparent 25%), 
-    linear-gradient(45deg, transparent 75%, #000000 75%), 
-    linear-gradient(-45deg, transparent 75%, #000000 75%);
-  background-size: 60px 60px;
-  background-position: 0 0, 0 30px, 30px -30px, -30px 0;
 }
 
 .welcome{
@@ -273,4 +270,51 @@ footer a , h2 {
     border: 3px solid #ff32c8;
     border-radius: 12px;
     margin: 20px 0;
+}
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    button {
+        width: 100%;
+    }
+    .welcome {
+        width: 100%;
+        padding: 10px;
+    }
+    .food-items {
+        width: 100%;
+        padding: 10px;
+    }
 }
