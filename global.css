@@ -41,7 +41,7 @@ nav a{
     margin: 10px;
     text-decoration: none;
 }
-
+/* menu page */
 .fbutton{
     display: inline-block;
     color: #ff32c8;
@@ -155,18 +155,89 @@ footer a , h2 {
 
 #cart {
     background: black;
-    color: hotpink;
-    border: 2px solid deepskyblue;
+    color: #ff32c8;
+    border: 2px solid #38cfff;
     padding: 20px;
     border-radius: 12px;
 }
 
 #cart button {
-    background: hotpink;
+    background: #ff32c8;
     color: white;
-    border: 1px solid deepskyblue;
-    padding: 5px 10px;
+    border: 1px solid #38cfff;
     cursor: pointer;
+}
+
+/* cart icon */
+
+.cartimg{
+    width: 40px;
+    position: relative;
+    left: -10px;
+}
+
+.cart {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 267px;
+    max-width: 90%;
+    height: 100vh;
+    background: #111;
+    color: #ff32c8;
+    border-left: 3px solid #38cfff;
+    box-shadow: 0 0 20px #38cfff;
+    padding: 25px;
+    z-index: 1000;
+    transition: right 0.4s ease;
+    overflow-y: auto;
+}
+
+.cart.active {
+    right: 0;
+}
+.cart-button{
+    position: fixed;
+    right: 20px;
+    top: 15px;
+    background: black;
+    color: #ff32c8;
+    border: 2px solid #38cfff;
+    border-radius: 20000px;
+    padding: 12px 12px;
+    cursor: pointer;
+    box-shadow: 0 0 12px #38cfff;
+    width: 50px;
+    height: 50px;
+}
+
+.cart-button:hover {
+    background: #ff32c8;
+}
+
+/* indside cart */
+
+.close-cart {
+    font-size: 35px;
+    float: right;
+    border-radius: 20px;
+}
+#cart-items {
+    margin-top: 30px;
+}
+
+#cart-items button {
+    background: #ff32c8;
+    color: white;
+    border: 1px solid #38cfff;
+    padding: 3px;
+    cursor: pointer;
+    border-radius: 20px;
+    display:flex;
+    transform: translateX(104px);
+}
+#cart-items p{
+    color: #38cfff;
 }
 
 /* Main page css */
@@ -239,7 +310,6 @@ footer a , h2 {
 
 
 /* About css */
-
  .about {
     background-color: bisque;
     padding: 40px 20px;
@@ -271,10 +341,11 @@ footer a , h2 {
     border-radius: 12px;
     margin: 20px 0;
 }
-@media screen and (max-width: 600px) {
 
+
+@media screen and (max-width: 600px) {
     body {
-        font-size: 14px;
+       font-size: 14px;
         padding: 10px;
     }
 
